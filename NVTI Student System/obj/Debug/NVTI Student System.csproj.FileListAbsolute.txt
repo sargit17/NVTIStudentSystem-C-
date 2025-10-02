@@ -1,0 +1,20 @@
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\bin\Debug\NVTI Student System.exe.config
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\bin\Debug\NVTI Student System.exe
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\bin\Debug\NVTI Student System.pdb
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.csprojResolveAssemblyReference.cache
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI_Student_System.Form1.resources
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI_Student_System.Properties.Resources.resources
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.csproj.GenerateResource.Cache
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.exe
+c:\users\ict-pc-18\documents\visual studio 2012\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.pdb
+C:\Users\ICT-PC-18\Documents\Visual Studio 2012\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI_Student_System.Login.resources
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\bin\Debug\NVTI Student System.exe.config
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.exe
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.pdb
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.csprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI_Student_System.Form1.resources
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI_Student_System.Login.resources
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI_Student_System.Properties.Resources.resources
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\obj\Debug\NVTI Student System.csproj.GenerateResource.Cache
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\bin\Debug\NVTI Student System.exe
+C:\Users\User\Desktop\SAR\Projects\NVTI Student System\NVTI Student System\bin\Debug\NVTI Student System.pdb
